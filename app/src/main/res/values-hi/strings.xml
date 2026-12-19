@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Hindi translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU विजेट</string>
+    <string name="app_name">LibreHU विजेट Beta</string>
     <string name="notif_channel">विजेट अपडेट</string>
     <string name="notif_text">विजेट के लिए हेड यूनिट पढ़ता है</string>
     <string name="widget_indicators_description">संकेतक लाइटें: हैंडब्रेक, लाइटें, इग्निशन, रिवर्स, टर्न सिग्नल</string>

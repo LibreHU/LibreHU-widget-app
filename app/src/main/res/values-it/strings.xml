@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Italian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Widget LibreHU</string>
+    <string name="app_name">Widget LibreHU Beta</string>
     <string name="notif_channel">Aggiornamento dei widget</string>
     <string name="notif_text">Legge l\'autoradio per i widget</string>
     <string name="widget_indicators_description">Spie: freno a mano, luci, accensione, retromarcia, indicatori di direzione</string>

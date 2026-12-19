@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Indonesian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Widget LibreHU</string>
+    <string name="app_name">Widget LibreHU Beta</string>
     <string name="notif_channel">Pembaruan widget</string>
     <string name="notif_text">Membaca head unit untuk widget</string>
     <string name="widget_indicators_description">Lampu indikator: rem tangan, lampu, kunci kontak, mundur, lampu sein</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Czech translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Widgety LibreHU</string>
+    <string name="app_name">Widgety LibreHU Beta</string>
     <string name="notif_channel">Aktualizace widgetů</string>
     <string name="notif_text">Čte autorádio pro widgety</string>
     <string name="widget_indicators_description">Kontrolky: ruční brzda, světla, zapalování, zpátečka, blinkry</string>
