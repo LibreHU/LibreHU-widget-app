@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Widgets LibreHU</string>
+    <string name="app_name">Widgets LibreHU Beta</string>
     <string name="notif_channel">Mise à jour des widgets</string>
     <string name="notif_text">Lit l\'autoradio pour les widgets</string>
     <string name="widget_indicators_description">Voyants : frein à main, feux, contact, marche arrière, clignotants</string>

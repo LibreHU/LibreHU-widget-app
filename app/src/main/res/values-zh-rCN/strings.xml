@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Chinese (Simplified) translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU 小部件</string>
+    <string name="app_name">LibreHU 小部件 Beta</string>
     <string name="notif_channel">小部件更新</string>
     <string name="notif_text">为小部件读取车机数据</string>
     <string name="widget_indicators_description">指示灯：手刹、车灯、点火、倒车、转向灯</string>

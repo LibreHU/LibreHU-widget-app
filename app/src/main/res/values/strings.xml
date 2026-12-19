@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">LibreHU Widgets</string>
+    <string name="app_name">LibreHU Widgets Beta</string>
     <string name="notif_channel">Widget updates</string>
     <string name="notif_text">Reads the head unit for the widgets</string>
     <string name="widget_indicators_description">Indicator lamps: handbrake, lights, ignition, reverse, turn signals</string>

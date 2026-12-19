@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Korean translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU 위젯</string>
+    <string name="app_name">LibreHU 위젯 Beta</string>
     <string name="notif_channel">위젯 업데이트</string>
     <string name="notif_text">위젯용으로 헤드 유닛을 읽는 중</string>
     <string name="widget_indicators_description">표시등: 주차 브레이크, 조명, 시동, 후진, 방향지시등</string>

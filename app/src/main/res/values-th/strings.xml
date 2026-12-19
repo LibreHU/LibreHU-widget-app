@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Thai translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">วิดเจ็ต LibreHU</string>
+    <string name="app_name">วิดเจ็ต LibreHU Beta</string>
     <string name="notif_channel">การอัปเดตวิดเจ็ต</string>
     <string name="notif_text">อ่านข้อมูลจอติดรถยนต์สำหรับวิดเจ็ต</string>
     <string name="widget_indicators_description">ไฟเตือน: เบรกมือ ไฟ สวิตช์กุญแจ เกียร์ถอยหลัง ไฟเลี้ยว</string>
