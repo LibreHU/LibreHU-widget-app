@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Vietnamese translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Tiện ích LibreHU</string>
+    <string name="app_name">Tiện ích LibreHU Beta</string>
     <string name="notif_channel">Cập nhật tiện ích</string>
     <string name="notif_text">Đọc dữ liệu màn hình ô tô cho các tiện ích</string>
     <string name="widget_indicators_description">Đèn báo: phanh tay, đèn, khóa điện, số lùi, xi nhan</string>

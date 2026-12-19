@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Turkish translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">LibreHU Widget\'ları</string>
+    <string name="app_name">LibreHU Widget\'ları Beta</string>
     <string name="notif_channel">Widget güncellemeleri</string>
     <string name="notif_text">Widget\'lar için multimedya ünitesini okur</string>
     <string name="widget_indicators_description">Uyarı lambaları: el freni, farlar, kontak, geri vites, sinyaller</string>

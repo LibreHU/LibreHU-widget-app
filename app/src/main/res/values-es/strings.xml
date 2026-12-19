@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Spanish translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">Widgets LibreHU</string>
+    <string name="app_name">Widgets LibreHU Beta</string>
     <string name="notif_channel">Actualización de los widgets</string>
     <string name="notif_text">Lee el autorradio para los widgets</string>
     <string name="widget_indicators_description">Testigos: freno de mano, luces, contacto, marcha atrás, intermitentes</string>
