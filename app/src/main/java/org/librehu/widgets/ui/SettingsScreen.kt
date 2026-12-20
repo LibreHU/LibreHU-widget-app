@@ -12,11 +12,13 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -42,6 +44,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -193,8 +196,11 @@ private fun ProbeList(
             modifier =
                 Modifier
                     .fillMaxWidth()
+                    .heightIn(min = KIT_TARGET)
                     .clip(RoundedCornerShape(12.dp))
-                    .clickable {
+                    .kitFocus()
+                    // The whole line ticks the box (audit 19/12: the box alone was 48 dp).
+                    .toggleable(value = checked, enabled = checked || selected.size < max, role = Role.Checkbox) {
                         if (checked) {
                             onChange(selected - p)
                         } else if (selected.size < max) {
@@ -212,11 +218,11 @@ private fun ProbeList(
             Spacer(Modifier.width(12.dp))
             Text(stringResource(p.label), color = CarColors.Text, fontSize = 17.sp, modifier = Modifier.weight(1f))
             if (checked) {
-                IconButton(onClick = { onChange(move(selected, index, -1)) }, enabled = index > 0) {
-                    Icon(Icons.Default.KeyboardArrowUp, stringResource(R.string.move_up), tint = CarColors.Text)
+                IconButton(onClick = { onChange(move(selected, index, -1)) }, enabled = index > 0, modifier = Modifier.size(KIT_TARGET)) {
+                    Icon(Icons.Default.KeyboardArrowUp, stringResource(R.string.move_up), tint = CarColors.Text, modifier = Modifier.size(34.dp))
                 }
-                IconButton(onClick = { onChange(move(selected, index, 1)) }, enabled = index < selected.size - 1) {
-                    Icon(Icons.Default.KeyboardArrowDown, stringResource(R.string.move_down), tint = CarColors.Text)
+                IconButton(onClick = { onChange(move(selected, index, 1)) }, enabled = index < selected.size - 1, modifier = Modifier.size(KIT_TARGET)) {
+                    Icon(Icons.Default.KeyboardArrowDown, stringResource(R.string.move_down), tint = CarColors.Text, modifier = Modifier.size(34.dp))
                 }
             }
         }
@@ -345,7 +351,7 @@ private fun SwitchRow(
         modifier =
             Modifier
                 .fillMaxWidth()
-                .clickable { onChange(!checked) }
+                .heightIn(min = KIT_TARGET).kitFocus().toggleable(value = checked, role = Role.Switch) { onChange(it) }
                 .padding(vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -355,7 +361,7 @@ private fun SwitchRow(
         }
         Switch(
             checked = checked,
-            onCheckedChange = onChange,
+            onCheckedChange = null,
             colors = SwitchDefaults.colors(checkedTrackColor = CarColors.Accent, checkedThumbColor = CarColors.OnAccent),
         )
     }
